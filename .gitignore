@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Env files
+.env
+
+# Test/tooling caches
+.pytest_cache/
+.mypy_cache/
+
+# Text Editor
+pviews-counter.sublime-project
+
+# Claude Code local settings
+.claude/
+CLAUDE.md
